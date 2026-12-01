@@ -1,0 +1,183 @@
+body {
+  background: #f6f7f9;
+}
+
+/* =========================================================
+   Site header + logo images
+   logo_main.png — 1370 × 386 px (light bg, horizontal logo)
+   logo_dark.png — 884  × 327 px (dark navy bg, with tagline)
+   ========================================================= */
+
+.site-header {
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 0.75rem 0;
+}
+
+.site-logo {
+  display: block;
+  height: 44px;
+  width: auto;
+}
+
+/* =========================================================
+   Hero
+   ========================================================= */
+.hero {
+  background: linear-gradient(135deg, #172033, #243b55);
+  color: white;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-weight: 700;
+  color: #b8d8ff;
+}
+
+.small-card {
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: white;
+}
+
+/* =========================================================
+   Table
+   ========================================================= */
+.table thead th {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #667085;
+}
+
+/* =========================================================
+   Verdict badges
+   ========================================================= */
+.badge-pull {
+  background-color: #198754;
+  color: #fff;
+  font-size: 0.75rem;
+  padding: 0.3em 0.65em;
+  border-radius: 0.35rem;
+}
+
+.badge-maybe {
+  background-color: #fd7e14;
+  color: #fff;
+  font-size: 0.75rem;
+  padding: 0.3em 0.65em;
+  border-radius: 0.35rem;
+}
+
+.badge-skip {
+  background-color: #6c757d;
+  color: #fff;
+  font-size: 0.75rem;
+  padding: 0.3em 0.65em;
+  border-radius: 0.35rem;
+}
+
+/* =========================================================
+   Progress bar
+   ========================================================= */
+.progress-bar {
+  background-color: #2ea3f2;
+}
+
+/* =========================================================
+   Vehicle detail chips
+   ========================================================= */
+.vehicle-chip {
+  display: inline-block;
+  background: rgba(0, 0, 0, 0.08);
+  border-radius: 0.3rem;
+  padding: 0.1em 0.5em;
+  font-size: 0.78rem;
+  color: #495057;
+}
+
+/* =========================================================
+   VIN scanner
+   ========================================================= */
+.scan-viewport {
+  position: relative;
+  max-height: 280px;
+}
+
+.scan-viewport video {
+  max-height: 280px;
+  object-fit: cover;
+}
+
+/* Blue targeting line to guide barcode alignment */
+.scan-guide {
+  position: absolute;
+  left: 8%;
+  right: 8%;
+  top: 50%;
+  transform: translateY(-50%);
+  height: 2px;
+  background: rgba(46, 163, 242, 0.85);
+  box-shadow: 0 0 10px rgba(46, 163, 242, 0.7);
+  pointer-events: none;
+}
+
+/* =========================================================
+   History
+   ========================================================= */
+.history-row {
+  border-bottom: 1px solid #f0f1f3;
+}
+.history-row:last-child {
+  border-bottom: none;
+}
+
+/* =========================================================
+   Difficulty dots
+   ========================================================= */
+.dot-filled {
+  color: #1f3a5f;
+  font-size: 0.65rem;
+  letter-spacing: 0.05em;
+}
+
+.dot-empty {
+  color: #d1d5db;
+  font-size: 0.65rem;
+  letter-spacing: 0.05em;
+}
+
+/* =========================================================
+   Trend badges
+   ========================================================= */
+.trend-badge {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.2em 0.55em;
+  border-radius: 0.35rem;
+  white-space: nowrap;
+}
+
+.trend-up {
+  background-color: #d1fae5;
+  color: #065f46;
+}
+
+.trend-down {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+
+.trend-neutral {
+  background-color: #f3f4f6;
+  color: #4b5563;
+}
+
+.trend-new {
+  background-color: transparent;
+  color: #9ca3af;
+  font-weight: 400;
+  border: 1px dashed #d1d5db;
+}
